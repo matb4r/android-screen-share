@@ -1,0 +1,60 @@
+:root {
+  color-scheme: dark;
+  background: #101316;
+  color: #eef2f5;
+  font: 1rem system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+  display: grid;
+  min-height: 100dvh;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  padding: .75rem 1.25rem;
+  background: #1c232a;
+}
+
+h1, p { margin: 0; }
+h1 { font-size: 1.1rem; }
+p { color: #cbd6df; }
+
+button {
+  margin-inline-start: auto;
+  padding: .4rem .8rem;
+  font: inherit;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 90dvh;
+  object-fit: contain;
+  background: #050607;
+}
+
+form:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: .75rem 1.25rem;
+  gap: .75rem;
+  background: #1c232a;
+}
+
+form input {
+  width: 7em;
+  padding: .4rem;
+  font: inherit;
+}
+
+form button { margin-inline-start: 0; }
+main:has(form:not([hidden])) { grid-template-rows: auto auto minmax(0, 1fr); }

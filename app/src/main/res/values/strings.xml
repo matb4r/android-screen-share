@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LAN Screen Share</string>
+    <string name="pairing_option">Require pairing code</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="idle">Idle</string>
+    <string name="starting">Starting receiver</string>
+    <string name="waiting">Waiting for the browser</string>
+    <string name="receiver_ready">Receiver ready</string>
+    <string name="connecting">Connecting video</string>
+    <string name="connected">Sharing your screen</string>
+    <string name="reconnecting">Connection interrupted. Reconnecting…</string>
+    <string name="stopping">Stopping share</string>
+    <string name="share_ended">Share ended</string>
+    <string name="share_screen">Share screen</string>
+    <string name="open_on_mac">Open this address in a browser on your Mac</string>
+    <string name="pairing_code">Pairing code %1$s</string>
+    <string name="notification_sharing">LAN Screen Share is capturing your screen</string>
+    <string name="wifi_required">Connect to a Wi-Fi network and try again.</string>
+    <string name="wifi_changed">The Wi-Fi address changed. Start again for a new receiver URL.</string>
+    <string name="receiver_ip_fallback">IP address</string>
+    <string name="receiver_ports_busy">Ports 8888, 7777, 8080, and 8000 are busy. Close apps using them and try again.</string>
+    <string name="host_failed">Could not start the receiver. Check Wi-Fi and try again.</string>
+    <string name="peer_failed">Could not connect video. Start a new share and try again.</string>
+    <string name="capture_failed">Screen capture could not start. Start a new share and approve capture again.</string>
+    <string name="projection_ended">Android ended screen capture. Start a new share to continue.</string>
+    <string name="consent_denied">Screen capture was declined. Try sharing again.</string>
+</resources>

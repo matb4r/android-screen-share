@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LAN Screen Share</title>
+    <link rel="stylesheet" href="./receiver.css">
+    <script type="module" src="./main.ts"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>LAN Screen Share</h1>
+        <p role="status">Waiting for the sender</p>
+        <button id="stop" type="button" disabled>Stop</button>
+      </header>
+      <form hidden>
+        <label for="pairing-code">Pairing code</label>
+        <input id="pairing-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+        <button type="submit">Join</button>
+      </form>
+      <video autoplay muted playsinline aria-label="Shared screen"></video>
+    </main>
+  </body>
+</html>

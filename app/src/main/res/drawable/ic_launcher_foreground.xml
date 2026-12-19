@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:name="receiver_screen"
+        android:fillColor="#FBFCFF"
+        android:pathData="M43,50 V42.4 Q43,37 48.4,37 H78.6 Q84,37 84,42.4 V61.9 Q84,67.3 78.6,67.3 H59 L62.4,63.9 H78.6 Q80.6,63.9 80.6,61.9 V42.4 Q80.6,40.4 78.6,40.4 H48.4 Q46.4,40.4 46.4,42.4 V50 Z" />
+    <path
+        android:name="sender_screen"
+        android:fillColor="#FBFCFF"
+        android:fillType="evenOdd"
+        android:pathData="M28,53 H44.4 Q48.4,53 48.4,57 V67 Q48.4,71 44.4,71 H28 Q24,71 24,67 V57 Q24,53 28,53 Z M28.3,56.1 H44.1 Q45.3,56.1 45.3,57.3 V66.7 Q45.3,67.9 44.1,67.9 H28.3 Q27.1,67.9 27.1,66.7 V57.3 Q27.1,56.1 28.3,56.1 Z" />
+    <path
+        android:name="share_arrow"
+        android:fillColor="#00DDF5"
+        android:pathData="M51,57 H57 V53 L63.5,58.8 L57,64.6 V60.6 H51 Z" />
+</vector>
